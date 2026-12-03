@@ -71,7 +71,6 @@
     }
 
     &-popup {
-      --bleed: 3rem;
       --stack-scale: calc(1 - 0.05 * var(--nested-drawers, 0));
       --drawer-padding-top: calc(var(--modal-padding) + env(safe-area-inset-top));
       --drawer-padding-right: calc(var(--modal-padding) + env(safe-area-inset-right));

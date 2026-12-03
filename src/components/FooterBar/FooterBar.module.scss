@@ -4,7 +4,6 @@
 
 @layer components {
   .footer-bar {
-    --bleed: 100dvh;
     --vertical-padding: 1rem;
 
     @include shadows.surface;

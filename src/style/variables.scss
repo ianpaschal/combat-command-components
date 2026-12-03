@@ -253,6 +253,12 @@
   --modal-padding: 1rem;
   --page-padding: 0.5rem;
 
+  /* iOS 26 Safari ignores fixed bars 105% of the viewport height or taller when
+   * tinting the status bar area, and draws its own blur over them instead. Keep
+   * the total height below that.
+   */
+  --bleed: 50dvh;
+
   // Component Sizes
   --size-small: 2rem;
   --size-small-padding: 0.5rem;
