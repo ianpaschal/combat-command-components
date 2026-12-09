@@ -29,6 +29,7 @@ export const dark: Theme = {
     header: '#EEEEEE', // Radix Gray 12 Dark
     ui: '#B4B4B4', // Radix Gray 11 Dark
     muted: '#484848', // Radix Gray 7 Dark
+    link: '#70B8FF', // Radix Blue 11 Dark
   },
   colors: {
     accent: {

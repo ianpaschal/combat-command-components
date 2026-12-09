@@ -34,6 +34,7 @@ export const buildThemeVars = (theme: Theme): Record<string, string> => {
     '--color-page-bg': theme.surface.page.bg,
     '--color-text-body': theme.text.body,
     '--color-text-header': theme.text.header,
+    '--color-text-link': theme.text.link,
     '--color-text-muted': theme.text.muted,
     '--color-text-ui': theme.text.ui,
     '--overlay-strength': String(theme.overlayStrength),

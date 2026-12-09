@@ -25,6 +25,7 @@ export const daybreak: Theme = {
     header: brandSecondary(25),
     ui: brandSecondary(35),
     muted: brandSecondary(60),
+    link: 'hsl(220, 65%, 60%)',
   },
   colors: {
     accent: {

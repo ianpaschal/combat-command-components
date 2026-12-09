@@ -24,6 +24,7 @@ export const light: Theme = {
     header: '#202020', // Radix Gray 12
     ui: '#646464', // Radix Gray 11
     muted: '#CECECE', // Radix Gray 7
+    link: '#0D74CE', // Radix Blue 11
   },
   colors: {
     accent: {

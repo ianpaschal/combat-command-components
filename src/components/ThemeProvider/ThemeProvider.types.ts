@@ -34,5 +34,6 @@ export type Theme = {
     body: string;
     ui: string;
     muted: string;
+    link: string;
   };
 };
