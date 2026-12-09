@@ -6,14 +6,14 @@ import { buildThemeVars } from '../src/components/ThemeProvider/ThemeProvider.ut
 import { light } from '../src/components/ThemeProvider/themes/light';
 
 const generated = Object.entries(buildThemeVars(light)).map(([key, value]) => (
-  `  ${key}: ${value};`
+  `    ${key}: ${value};`
 )).join('\n');
 
 const filePath = join(dirname(fileURLToPath(import.meta.url)), '../src/style/variables.scss');
 const content = readFileSync(filePath, 'utf-8');
 
-const START_MARKER = '  // @generated-start';
-const END_MARKER = '  // @generated-end';
+const START_MARKER = '    // @generated-start';
+const END_MARKER = '    // @generated-end';
 
 const startIdx = content.indexOf(START_MARKER);
 const endIdx = content.indexOf(END_MARKER);

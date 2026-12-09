@@ -134,7 +134,7 @@ console.log(theme.surface.card.bg);
 
 Themes only set colors and surface effects. Sizes, corner radii and type sizes belong to the app, not to a theme, so switching themes never changes the layout. They are CSS custom properties on `:root`, and each one can be changed on its own.
 
-To change them, set them on `:root` in a stylesheet loaded after the library's:
+To change them, set them on `:root` in any stylesheet. The defaults are in the library's lowest layer, so your values win wherever they load, as long as they aren't in a layer of their own:
 
 ```scss
 :root {
