@@ -295,6 +295,10 @@
   --line-height-small: 1.25rem;
 }
 
+/* TODO: Remove this media query and make its values the defaults. Consumers
+ * will set their own type sizes instead. This is a breaking change, so save it
+ * for the next major release.
+ */
 @media (width >= 480px) {
   :root {
     --font-size-large: 1rem;

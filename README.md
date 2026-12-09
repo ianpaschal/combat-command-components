@@ -130,6 +130,43 @@ const { theme } = useThemeManager();
 console.log(theme.surface.card.bg);
 ```
 
+## Sizes, Radii and Type
+
+Themes only set colors and surface effects. Sizes, corner radii and type sizes belong to the app, not to a theme, so switching themes never changes the layout. They are CSS custom properties on `:root`, and each one can be changed on its own.
+
+To change them, set them on `:root` in a stylesheet loaded after the library's:
+
+```scss
+:root {
+  // Denser controls
+  --size-small: 1.75rem;
+  --size-small-padding: 0.4375rem;
+
+  // Rounder corners
+  --border-radius-normal: 0.5rem;
+  --border-radius-wide: 0.75rem;
+
+  // Smaller text
+  --font-size-normal: 0.875rem;
+  --line-height-normal: 1.25rem;
+}
+```
+
+| Variables | Default | Used for |
+| --- | --- | --- |
+| `--size-small`, `--size-normal`, `--size-large` | `2rem`, `2.5rem`, `3rem` | Height of controls at each `size`. A checkbox is half of its size. |
+| `--size-small-padding`, `--size-normal-padding`, `--size-large-padding` | `0.5rem`, `0.75rem`, `1rem` | Padding of controls at each `size`. |
+| `--switch-size-small`, `--switch-size-normal`, `--switch-size-large` | `0.75rem`, `1rem`, `1.5rem` | Height of a `Switch` at each `size`. |
+| `--border-radius-tight`, `--border-radius-normal`, `--border-radius-wide` | `0.25rem`, `0.375rem`, `0.5rem` | Corners, chosen with `corners`. |
+| `--font-size-small`, `--font-size-normal`, `--font-size-large` | `0.875rem`, `1rem`, `1.125rem` | Text. Variants use the normal size. |
+| `--line-height-small`, `--line-height-normal`, `--line-height-large` | `1.25rem`, `1.5rem`, `1.75rem` | Line heights matching each text size. |
+| `--border-width`, `--focus-width` | `1px`, `3px` | Borders and focus rings. |
+| `--page-padding`, `--modal-padding` | `0.5rem`, `1rem` | Space around pages and inside modals. |
+
+From 480px wide, the library makes text one step smaller and gives pages and modals more padding. This will change in the next major release: those wider values become the defaults, and apps that want larger text on small screens add their own media query.
+
+Hit areas stay at least 40px whatever the sizes, so smaller controls remain easy to click and tap.
+
 ## Development
 
 ### Building
