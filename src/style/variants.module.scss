@@ -62,7 +62,9 @@ $sides: "top", "right", "bottom", "left";
             color: var(--color-#{$variant}-#{$intent}-text-hover);
           }
 
-          &:active {
+          // A trigger stays pressed while its popup is open.
+          &:active,
+          &[data-popup-open] {
             --variant-bg: var(--color-#{$variant}-#{$intent}-bg-active);
 
             color: var(--color-#{$variant}-#{$intent}-text-active);

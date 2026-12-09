@@ -3,7 +3,6 @@ import { Menu as Base } from '@base-ui/react/menu';
 
 import { isReactElement, sx } from '../../../../utils';
 import { MenuDisplayProps } from '../../Menu.types';
-import { MenuArrow } from '../Arrow/Arrow';
 
 import styles from './DesktopMenu.module.scss';
 
@@ -16,14 +15,13 @@ export const DesktopMenu = ({
   <Base.Root>
     <Base.Trigger render={children} />
     <Base.Portal>
-      <Base.Positioner sideOffset={8} align={align}>
+      <Base.Positioner sideOffset={4} align={align}>
         <Base.Popup className={sx({
           variant: 'surface',
-          corners: 'normal',
+          corners: 'wide',
           elevation: 5,
         }, styles.desktopMenuPopup)}
         >
-          <MenuArrow />
           <div className={styles.desktopMenuGroups}>
             {groups.map((group, i) => (
               <Base.Group
@@ -46,7 +44,7 @@ export const DesktopMenu = ({
                       variant: 'ghost',
                       size: 'small',
                       intent: item.intent ?? 'secondary',
-                      corners: 'tight',
+                      corners: 'normal',
                     }, styles.desktopMenuItem)}
                     onClick={() => item.handler()}
                     data-has-icons={hasIcons || undefined}
