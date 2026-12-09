@@ -57,5 +57,25 @@ export const midnight: Theme = {
       focus: 'hsl(220, 65%, 60%)',
       text: 'hsl(0, 0%, 100%)',
     },
+    orange: {
+      bg: 'hsl(28, 95%, 58%)',
+      focus: 'hsl(28, 95%, 58%)',
+      text: 'hsl(0, 0%, 100%)',
+    },
+    teal: {
+      bg: 'hsl(175, 50%, 42%)',
+      focus: 'hsl(175, 50%, 42%)',
+      text: 'hsl(0, 0%, 100%)',
+    },
+    purple: {
+      bg: 'hsl(270, 55%, 62%)',
+      focus: 'hsl(270, 55%, 62%)',
+      text: 'hsl(0, 0%, 100%)',
+    },
+    magenta: {
+      bg: 'hsl(330, 75%, 60%)',
+      focus: 'hsl(330, 75%, 60%)',
+      text: 'hsl(0, 0%, 100%)',
+    },
   },
 };

@@ -61,26 +61,25 @@ export const dark: Theme = {
       focus: '#0090FF', // Radix Blue 9
       text: '#FFFFFF',
     },
-
-    // orange: {
-    //   bg: '#F76B15', // Radix Orange 9
-    //   focus: '#0090FF', // Radix Blue 9
-    //   text: '#FFFFFF',
-    // },
-    // teal: {
-    //   bg: '#12A594', // Radix Teal 9
-    //   focus: '#0090FF', // Radix Blue 9
-    //   text: '#FFFFFF',
-    // },
-    // purple: {
-    //   bg: '#8E4EC6', // Radix Purple 9
-    //   focus: '#0090FF', // Radix Blue 9
-    //   text: '#FFFFFF',
-    // },
-    // magenta: {
-    //   bg: '#E93D82', // Radix Crimson 9
-    //   focus: '#0090FF', // Radix Blue 9
-    //   text: '#FFFFFF',
-    // },
+    orange: {
+      bg: '#F76B15', // Radix Orange 9
+      focus: '#0090FF', // Radix Blue 9
+      text: '#FFFFFF',
+    },
+    teal: {
+      bg: '#12A594', // Radix Teal 9
+      focus: '#0090FF', // Radix Blue 9
+      text: '#FFFFFF',
+    },
+    purple: {
+      bg: '#8E4EC6', // Radix Purple 9
+      focus: '#0090FF', // Radix Blue 9
+      text: '#FFFFFF',
+    },
+    magenta: {
+      bg: '#E93D82', // Radix Crimson 9
+      focus: '#0090FF', // Radix Blue 9
+      text: '#FFFFFF',
+    },
   },
 };

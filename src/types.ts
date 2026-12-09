@@ -32,11 +32,10 @@ export const THEME_COLORS = [
   'yellow',
   'green',
   'blue',
-
-  // 'orange',
-  // 'teal',
-  // 'purple',
-  // 'magenta',
+  'orange',
+  'teal',
+  'purple',
+  'magenta',
 ] as const;
 
 export type ThemeColor = (typeof THEME_COLORS)[number];
