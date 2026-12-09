@@ -20,6 +20,11 @@ const meta: Meta<typeof Checkbox> = {
       description: 'Whether the checkbox is in an indeterminate state.',
       table: { category: 'Behavior' },
     },
+    size: {
+      control: 'select',
+      options: ['small', 'normal', 'large'],
+      description: 'The size of the checkbox.',
+    },
     onChange: { table: { disable: true } },
   },
 };
@@ -33,5 +38,6 @@ export const Default: Story = {
     defaultValue: false,
     disabled: false,
     indeterminate: false,
+    size: 'normal',
   },
 };

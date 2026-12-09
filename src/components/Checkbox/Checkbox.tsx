@@ -8,6 +8,7 @@ import { Checkbox as BaseCheckbox } from '@base-ui/react/checkbox';
 import clsx from 'clsx';
 import { Check, Minus } from 'lucide-react';
 
+import { ElementSize } from '../../types';
 import { getStyleClassNames } from '../../utils/getStyleClassNames';
 
 import styles from './Checkbox.module.scss';
@@ -17,6 +18,7 @@ export interface CheckboxProps extends Omit<ComponentPropsWithoutRef<typeof Base
 > {
   defaultValue?: boolean;
   onChange?: (checked: boolean) => void;
+  size?: ElementSize;
   value?: boolean;
 }
 
@@ -25,12 +27,14 @@ export const Checkbox = forwardRef<ElementRef<typeof BaseCheckbox.Root>, Checkbo
   defaultValue = false,
   indeterminate = false,
   onChange,
+  size = 'normal',
   value,
   ...props
 }, ref): ReactElement => (
   <BaseCheckbox.Root
     ref={ref}
     {...props}
+    data-size={size}
     className={(state) => clsx(getStyleClassNames({
       variant: state.checked || state.indeterminate ? 'solid' : 'ghost',
       intent: state.checked || state.indeterminate ? 'primary' : 'secondary',

@@ -1,5 +1,6 @@
 @use "../../style/layers";
 @use "../../style/flex";
+@use "../../style/sizes";
 @use "../../style/text";
 
 @layer components {
@@ -17,18 +18,32 @@
     }
 
     &-control {
+      @include sizes.min-hit-area(var(--checkbox-size));
+
+      --checkbox-size: calc(var(--size-normal) * 0.5);
+
+      position: relative;
+
       display: flex;
       flex-shrink: 0;
       align-items: center;
       justify-content: center;
 
       box-sizing: border-box;
-      width: 1.25rem;
-      height: 1.25rem;
+      width: var(--checkbox-size);
+      height: var(--checkbox-size);
       margin: 0;
       padding: 0;
 
       outline: 0;
+
+      &[data-size="small"] {
+        --checkbox-size: calc(var(--size-small) * 0.5);
+      }
+
+      &[data-size="large"] {
+        --checkbox-size: calc(var(--size-large) * 0.5);
+      }
     }
 
     &-indicator {
@@ -41,8 +56,8 @@
       }
 
       svg {
-        width: 0.875rem;
-        height: 0.875rem;
+        width: calc(var(--checkbox-size) * 0.7);
+        height: calc(var(--checkbox-size) * 0.7);
       }
     }
   }
