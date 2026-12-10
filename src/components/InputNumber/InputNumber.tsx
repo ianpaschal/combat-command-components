@@ -37,7 +37,7 @@ export const InputNumber = forwardRef<HTMLInputElement, InputNumberProps>(({
       {...props}
       ref={ref}
       inputMode="decimal"
-      type="text"
+      type="number"
       {...numberTextProps}
     />
   );
