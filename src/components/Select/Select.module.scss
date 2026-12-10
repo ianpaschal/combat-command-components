@@ -1,5 +1,6 @@
 @use "../../style/layers";
 @use "../../style/flex";
+@use "../../style/text";
 @use "../../style/variables";
 
 @layer components {
@@ -13,7 +14,6 @@
       @include flex.row($gap: 0.5rem, $yAlign: center);
 
       user-select: none;
-      width: 100%;
       line-height: 1rem;
 
       &[data-clearable="true"] {
@@ -28,6 +28,8 @@
       }
 
       &-value {
+        @include text.single-line;
+
         flex-grow: 1;
         text-align: left;
       }
