@@ -29,6 +29,8 @@
 
     font-size: var(--font-size-normal);
 
+    background-color: var(--color-card-bg);
+
     &-content {
       display: grid;
     }
@@ -42,12 +44,13 @@
 
       color: var(--color-text-ui);
 
-      background-color: var(--color-card-bg);
+      background-color: transparent;
 
       &[data-header="true"] {
         position: sticky;
         z-index: 1;
         top: 0;
+        background-color: var(--color-card-bg);
       }
 
       &[data-row-last="true"] {
