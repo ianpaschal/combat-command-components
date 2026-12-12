@@ -1,15 +1,13 @@
-<img width="2160" height="450" alt="backdrop" src="https://github.com/user-attachments/assets/a610b433-7a66-4d5b-9cf0-00e5cd324f0c" />
-
-# Combat Command: Game Systems
+# Larix UI
 
 A React component library for the Combat Command application.
 
-## [Storybook](https://ianpaschal.github.io/combat-command-components/)
+## [Storybook](https://larix-ui.github.io/larix-ui/)
 
 ## Installation
 
 ```bash
-npm install @ianpaschal/combat-command-components
+npm install @ianpaschal/larix-ui
 ```
 
 ## Peer Dependencies
@@ -25,8 +23,8 @@ This library requires the following peer dependencies:
 ### Importing Components
 
 ```typescript
-import { AppLogo, AppNavigation, Badge } from '@ianpaschal/combat-command-components';
-import '@ianpaschal/combat-command-components/index.css';
+import { AppLogo, AppNavigation, Badge } from '@ianpaschal/larix-ui';
+import '@ianpaschal/larix-ui/index.css';
 ```
 
 ### Importing Styles
@@ -35,13 +33,13 @@ The library provides several style exports:
 
 ```typescript
 // Main stylesheet (includes all component styles)
-import '@ianpaschal/combat-command-components/index.css';
+import '@ianpaschal/larix-ui/index.css';
 
 // CSS variables only
-import '@ianpaschal/combat-command-components/styles/variables.css';
+import '@ianpaschal/larix-ui/styles/variables.css';
 
 // CSS reset only
-import '@ianpaschal/combat-command-components/styles/reset.css';
+import '@ianpaschal/larix-ui/styles/reset.css';
 ```
 
 ## Components
@@ -57,7 +55,7 @@ import '@ianpaschal/combat-command-components/styles/reset.css';
 Wrap your app once at the root. No props are required — the provider always starts on the `__system` theme, which follows the OS light/dark preference.
 
 ```tsx
-import { ThemeProvider } from '@ianpaschal/combat-command-components';
+import { ThemeProvider } from '@ianpaschal/larix-ui';
 
 const App = () => (
   <ThemeProvider>
@@ -71,7 +69,7 @@ const App = () => (
 Call `registerTheme` at module level before your app mounts. It takes a key, a partial theme object, and an optional parent key to inherit from (defaults to `'light'`).
 
 ```ts
-import { registerTheme } from '@ianpaschal/combat-command-components';
+import { registerTheme } from '@ianpaschal/larix-ui';
 
 // Extend the built-in light theme
 registerTheme('brand', {
@@ -105,7 +103,7 @@ Built-in keys are `'light'`, `'dark'`, and `'midnight'`. The special key `'__sys
 Use `useThemeManager` inside the tree to read the current state and switch themes:
 
 ```tsx
-import { useThemeManager } from '@ianpaschal/combat-command-components';
+import { useThemeManager } from '@ianpaschal/larix-ui';
 
 const ThemeSelector = () => {
   const { key, options, setTheme } = useThemeManager();

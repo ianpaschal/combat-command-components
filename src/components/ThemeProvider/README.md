@@ -17,7 +17,7 @@ No other setup is needed for React apps.
 The stylesheet is injected automatically on mount.
 
 ```tsx
-import { ThemeProvider } from '@ianpaschal/combat-command-components';
+import { ThemeProvider } from '@ianpaschal/larix-ui';
 
 export const App = () => (
   <ThemeProvider>
@@ -49,7 +49,7 @@ It is the default when no preference is stored.
 ### Accessing the Theme in a Component
 
 ```tsx
-import { useThemeManager } from '@ianpaschal/combat-command-components';
+import { useThemeManager } from '@ianpaschal/larix-ui';
 
 const { key, theme, options, setTheme } = useThemeManager();
 ```
@@ -67,7 +67,7 @@ Call `registerTheme` before the app mounts.
 Each registered theme is merged on top of a parent (defaults to `light`).
 
 ```ts
-import { registerTheme } from '@ianpaschal/combat-command-components';
+import { registerTheme } from '@ianpaschal/larix-ui';
 
 registerTheme('branded', {
   displayName: 'Branded',
@@ -93,7 +93,7 @@ For server-rendered pages, inject the stylesheet and preflight script into `<hea
 import {
   getThemeStyleSheet,
   injectThemePreflight,
-} from '@ianpaschal/combat-command-components';
+} from '@ianpaschal/larix-ui';
 
 const themeCSS = getThemeStyleSheet();
 ---
