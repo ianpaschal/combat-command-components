@@ -263,7 +263,7 @@
     --footer-bar-height: 0;
 
     // Spacing
-    --modal-padding: 1rem;
+    --modal-padding: calc(1rem - var(--border-width));
     --page-padding: 0.5rem;
 
     /* iOS 26 Safari ignores fixed bars 105% of the viewport height or taller when
@@ -312,7 +312,7 @@
       --line-height-large: 1.5rem;
       --line-height-normal: 1.25rem;
       --line-height-small: 1rem;
-      --modal-padding: 1.5rem;
+      --modal-padding: calc(1.5rem - var(--border-width));
       --page-padding: 1rem;
     }
   }

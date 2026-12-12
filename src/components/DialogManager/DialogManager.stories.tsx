@@ -7,11 +7,13 @@ import type { Meta, StoryObj } from '@storybook/react';
 
 import { longContent } from '../../fixtures';
 import { Button } from '../Button';
+import { DialogAction } from './Dialog';
 import { DialogContext } from './Dialog.context';
 import { DialogManager } from './DialogManager';
 import { useDialogManager } from './DialogManager.hooks';
 
 interface StoryArgs {
+  actions?: DialogAction[];
   title: string;
   content: ReactNode;
   cancelText?: string;
@@ -154,6 +156,11 @@ const meta: Meta<StoryArgs> = {
     confirmText: {
       control: 'text',
       description: 'Override the label for the confirm button.',
+      table: { category: 'Content' },
+    },
+    actions: {
+      control: 'object',
+      description: 'Custom footer actions. Omit for the default cancel and confirm buttons; pass an empty array to hide the footer.',
       table: { category: 'Content' },
     },
     preventCancel: {

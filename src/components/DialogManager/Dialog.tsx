@@ -99,6 +99,8 @@ export const Dialog = ({
     setDirty: (dirty: boolean) => setDirty(id, dirty),
   };
 
+  const showFooter = !actions || actions.length > 0;
+
   const [child, ...children] = nested ?? [];
   return (
     <BaseDialog.Root
@@ -146,26 +148,28 @@ export const Dialog = ({
               </ScrollArea>
             )}
           </DialogContextProvider>
-          <div className={styles.dialogFooter}>
-            {!preventCancel && (
-              <BaseDialog.Close render={(props) => (
-                <Button {...props} text={cancelText ?? 'Cancel'} variant="shaded" intent="secondary" disabled={disabled} />
-              )} />
-            )}
-            {actions?.length ? actions.map((action, i) => (
-              <Button
-                {...action}
-                key={`action_${i}`}
-                disabled={disabled || action.disabled}
-                tabIndex={0}
-                onClick={() => action.onClick ? action.onClick(id) : undefined}
-              />
-            )) : (
-              <BaseDialog.Close render={(props) => (
-                <Button {...props} text={confirmText ?? 'Confirm'} intent="primary" disabled={disabled} />
-              )} />
-            )}
-          </div>
+          {showFooter && (
+            <div className={styles.dialogFooter}>
+              {!preventCancel && (
+                <BaseDialog.Close render={(props) => (
+                  <Button {...props} text={cancelText ?? 'Cancel'} variant="shaded" intent="secondary" disabled={disabled} />
+                )} />
+              )}
+              {actions?.length ? actions.map((action, i) => (
+                <Button
+                  {...action}
+                  key={`action_${i}`}
+                  disabled={disabled || action.disabled}
+                  tabIndex={0}
+                  onClick={() => action.onClick ? action.onClick(id) : undefined}
+                />
+              )) : (
+                <BaseDialog.Close render={(props) => (
+                  <Button {...props} text={confirmText ?? 'Confirm'} intent="primary" disabled={disabled} />
+                )} />
+              )}
+            </div>
+          )}
           {child && (
             <Dialog {...child} nested={children} />
           )}
